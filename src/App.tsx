@@ -107,18 +107,18 @@ function PageHero({ eyebrow, title, description }: { eyebrow: string; title: str
 }
 
 function HomePage() {
-  usePageMeta('Home', 'A welcoming Midwest pickleball community for Deaf and Hard of Hearing players, families, and friends. Explore the event archive and our story.');
+  usePageMeta('2027 Kansas City Tournament', 'Join Deaf and Hard of Hearing pickleball players in Kansas City, June 18–20, 2027, for three days of competition and community.');
   return (
     <>
       <section className="hero">
         <div className="hero-inner">
           <div className="hero-copy">
-            <div className="eyebrow" style={{ color: '#f2cf43' }}>Deaf Midwest Pickleball</div>
-            <h1>Our game.<br />Our <em>community.</em></h1>
-            <p>Bringing Deaf and Hard of Hearing pickleball players, families, and friends together across the Midwest—on court and beyond.</p>
+            <div className="eyebrow" style={{ color: '#f2cf43' }}>June 18–20, 2027 · Father’s Day Weekend</div>
+            <h1>Kansas City,<br /><em>here we come!</em></h1>
+            <p>We’re excited to bring the Deaf Midwest Pickleball community together at KC Pickleball Club in Kansas City, Missouri.</p>
             <div style={{ marginTop: 28 }}>
-              <Link className="button button-primary" href="/tournament/">Explore the tournament archive</Link>
-              <Link className="button button-outline" href="/about/">Our story</Link>
+              <a className="button button-primary" href="#2027-tournament">See the weekend plan</a>
+              <a className="button button-outline" href="https://www.facebook.com/reel/2999880847063795" target="_blank" rel="noreferrer">Share the announcement</a>
             </div>
           </div>
           <div className="hero-art">
@@ -139,16 +139,27 @@ function HomePage() {
             </div>
           </div>
         </section>
-        <section className="section tint">
+        <section className="section tint" id="2027-tournament">
           <div className="wrap location">
             <div>
-              <div className="eyebrow">The latest chapter · 2026</div>
-              <h2>Twin Cities, Minnesota</h2>
-              <p>The 2026 gathering brought the tournament to the Twin Cities, with play hosted at Chip’s Pickleball Club in Eagan. The event ran June 26–28, 2026 and is now part of our history.</p>
-              <p><strong>Chip’s Pickleball Club</strong><br />980 Discovery Road<br />Eagan, MN 55121</p>
-              <a className="button button-primary" href="https://www.chipspickleball.com/" target="_blank" rel="noreferrer">Visit Chip’s Pickleball Club</a>
+              <div className="eyebrow">Upcoming tournament · Kansas City</div>
+              <h2>June 18–20, 2027</h2>
+              <p><strong>KC Pickleball Club</strong><br />Kansas City, Missouri<br />Father’s Day Weekend</p>
+              <h3>3 days. 3 ways to win!</h3>
+              <ul>
+                <li><strong>Friday:</strong> Deaf Team Competition (MLP format) with cash prizes</li>
+                <li><strong>Saturday:</strong> Men’s &amp; Women’s Doubles</li>
+                <li><strong>Sunday:</strong> Mixed Doubles</li>
+              </ul>
+              <p>All gender identities are welcome. No age brackets—just your game!</p>
+              <p>More details are coming in early 2027. Mark your calendars, find your partners, and start training!</p>
+              <p>Help us spread the word by sharing this post with your pickleball friends!</p>
+              <p>
+                <a className="button button-primary" href="mailto:kcdeafpickleball@gmail.com">Email the organizers</a>
+                <a className="button" style={{ border: '1px solid #bcc8bf', marginLeft: 8 }} href="https://www.facebook.com/reel/2999880847063795" target="_blank" rel="noreferrer">Share the Facebook post</a>
+              </p>
             </div>
-            <img src={image('minneapolis-1024x683.png')} alt="Minneapolis landmark and skyline, representing the Twin Cities host region" />
+            <img src={image('IMG_7803-300x225.jpg')} alt="Players celebrate together at a Deaf Midwest Pickleball tournament" />
           </div>
         </section>
         <section className="section">
